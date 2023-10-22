@@ -1,4 +1,4 @@
-# BaseErrorCodes Class
+# Error Codes
 
 The `BaseErrorCodes` class is a part of the `Base.Shared` namespace in your application. This class serves as a central repository for error codes and their corresponding error messages. Error codes are essential for identifying and handling errors in software systems, making debugging and troubleshooting more efficient.
 
